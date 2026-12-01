@@ -24,7 +24,6 @@
   // 不要把真实域名提交到公开仓库——复制本文件为 wrangler.local.jsonc 并加入：
   //   "routes": [{ "pattern": "board.yourdomain.com", "custom_domain": true }]
   // 然后用 `wrangler deploy -c wrangler.local.jsonc` 部署。
-  "observability": {
-    "enabled": true
-  }
+  // 日志（Workers Logs 超出免费额度会计费）已关闭；如需排查问题临时打开：
+  // "observability": { "enabled": true }
 }
